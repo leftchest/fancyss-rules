@@ -1,16 +1,16 @@
 {
   "gfwlist": {
     "name": "gfwlist.conf",
-    "date": "2026-12-26 07:34",
-    "md5": "5a1e3fef0ff8718989a5808d5a70acf3",
-    "count": "4452"
+    "date": "2026-12-27 07:04",
+    "md5": "872326142751c5c2ded70a6389973c5f",
+    "count": "4492"
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-26 07:34",
-    "md5": "97b3694935ad4e77bf6a5908c0c994ce",
-    "count": "4106",
-    "count_ip": "285227243"
+    "date": "2026-12-27 07:04",
+    "md5": "d06c82824c1cc23a6224ffadca846a8a",
+    "count": "4107",
+    "count_ip": "285228265"
   },
   "cdn_china": {
     "name": "cdn.txt",
